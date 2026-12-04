@@ -1,3 +1,4 @@
+/*Create a program to add two distances in inch & feet using the concept of structures.*/
 #include<stdio.h>
 struct distance
 {
