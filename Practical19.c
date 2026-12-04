@@ -1,3 +1,4 @@
+/*Write program to Display Prime Numbers Between Intervals Using Function.*/
 #include<stdio.h>
  
 int prime(int n)
