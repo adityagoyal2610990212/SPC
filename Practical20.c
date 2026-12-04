@@ -1,3 +1,4 @@
+/* Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.*/
 #include<stdio.h>
  
 int factorial(int n)
