@@ -1,3 +1,4 @@
+/*Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.*/
 #include<stdio.h>
 int main()
 {
