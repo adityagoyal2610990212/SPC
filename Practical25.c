@@ -1,3 +1,4 @@
+/*Use array concept to find transpose of a Matrix*/
 #include<stdio.h>
 int main()
 {
