@@ -1,3 +1,4 @@
+/*Experiment with auto, static, register, and extern variables.*/
 #include<stdio.h>
 int count = 10;
  
