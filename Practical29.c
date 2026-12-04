@@ -1,3 +1,4 @@
+/*Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.*/
 #include<stdio.h>
 struct employee
 {
