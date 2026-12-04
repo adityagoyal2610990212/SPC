@@ -1,3 +1,4 @@
+/*Create a program to check a number is Armstrong or not using for loop.*/
 #include<stdio.h>
 int main()
 {
