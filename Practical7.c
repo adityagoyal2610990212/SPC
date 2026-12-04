@@ -1,3 +1,5 @@
+/*Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations.
+    Display results clearly.*/
 #include<stdio.h>
 int main()
 {
