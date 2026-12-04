@@ -1,3 +1,4 @@
+/*Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.*/
 #include<stdio.h>
 #include<string.h>
 int main()
