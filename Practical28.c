@@ -1,3 +1,4 @@
+/*Create a program to add two complex numbers using the concept of structures in C.*/
 #include<stdio.h>
 struct complex
 {
